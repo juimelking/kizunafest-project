@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin — Kizuna Fest</title>
+  <link rel="icon" href="assets/images/logo-kizuna.jpg" type="image/jpeg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/admin.css" />
+</head>
+<body>
+  <div class="poster-bg" id="posterBg" aria-hidden="true"></div>
+  <div class="poster-overlay" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img id="headerLogo" src="assets/images/logo-kizuna.jpg" alt="Logo Kizuna Fest" class="brand-logo" />
+        <span class="brand-name">KIZUNA ADMIN</span>
+      </a>
+      <a href="index.html" class="btn btn-secondary btn-sm">← Retour au site</a>
+    </div>
+  </header>
+
+  <main class="container admin-main">
+    <!-- Vue 1 : Connexion -->
+    <section id="loginSection" class="glass-card admin-login-card">
+      <h1>Espace organisateur</h1>
+      <p class="admin-subtitle">Connecte-toi pour consulter les résultats du sondage Kizuna Fest.</p>
+
+      <form id="loginForm" novalidate>
+        <div class="form-group">
+          <label for="adminEmail">Email</label>
+          <input type="email" id="adminEmail" required placeholder="admin@kizunafest.ci" autocomplete="email" />
+        </div>
+
+        <div class="form-group">
+          <label for="adminPassword">Mot de passe</label>
+          <input type="password" id="adminPassword" required placeholder="••••••••" autocomplete="current-password" />
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block" id="loginBtn">Se connecter</button>
+        <p class="form-feedback" id="loginFeedback" role="status"></p>
+      </form>
+    </section>
+
+    <!-- Vue 2 : Tableau de bord (masqué tant que non connecté) -->
+    <section id="dashboardSection" class="admin-dashboard hidden">
+      <div class="dashboard-topbar">
+        <div>
+          <h1>Statistiques du sondage</h1>
+          <p class="admin-subtitle" id="adminUserEmail">Connecté</p>
+        </div>
+        <div class="dashboard-actions">
+          <button type="button" class="btn btn-secondary btn-sm" id="exportCsvBtn">Exporter CSV</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="refreshBtn">Actualiser</button>
+          <button type="button" class="btn btn-primary btn-sm" id="logoutBtn">Déconnexion</button>
+        </div>
+      </div>
+
+      <p class="form-feedback" id="dashboardFeedback" role="status" aria-live="polite"></p>
+
+      <!-- KPIs -->
+      <div class="kpi-grid">
+        <article class="glass-card kpi-card">
+          <span class="kpi-label">Total réponses</span>
+          <strong class="kpi-value" id="kpiTotal">0</strong>
+        </article>
+        <article class="glass-card kpi-card">
+          <span class="kpi-label">Très intéressés</span>
+          <strong class="kpi-value" id="kpiHighInterest">0%</strong>
+        </article>
+        <article class="glass-card kpi-card">
+          <span class="kpi-label">Certains de venir</span>
+          <strong class="kpi-value" id="kpiCertain">0%</strong>
+        </article>
+        <article class="glass-card kpi-card">
+          <span class="kpi-label">Activité #1</span>
+          <strong class="kpi-value kpi-value-sm" id="kpiTopActivity">—</strong>
+        </article>
+      </div>
+
+      <!-- Graphiques (barres horizontales lisibles sur mobile) -->
+      <div class="charts-grid">
+        <article class="glass-card chart-card">
+          <h3>Niveau d'intérêt</h3>
+          <div id="chartInterestLevel" class="bar-chart"></div>
+        </article>
+
+        <article class="glass-card chart-card">
+          <h3>Probabilité de participation</h3>
+          <div id="chartAttendance" class="bar-chart"></div>
+        </article>
+
+        <article class="glass-card chart-card">
+          <h3>Activités les plus populaires</h3>
+          <div id="chartActivities" class="bar-chart"></div>
+        </article>
+
+        <article class="glass-card chart-card">
+          <h3>Budgets envisagés</h3>
+          <div id="chartBudgets" class="bar-chart"></div>
+        </article>
+
+        <article class="glass-card chart-card">
+          <h3>Tranches d'âge</h3>
+          <div id="chartAgeRange" class="bar-chart"></div>
+        </article>
+
+        <article class="glass-card chart-card">
+          <h3>Centres d'intérêt</h3>
+          <div id="chartInterests" class="bar-chart"></div>
+        </article>
+      </div>
+
+      <!-- Dernières suggestions -->
+      <article class="glass-card suggestions-card">
+        <h3>Dernières suggestions du public</h3>
+        <div id="suggestionsList" class="suggestions-list">
+          <p class="empty-state">Aucune suggestion pour le moment.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/supabase-client.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

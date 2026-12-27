@@ -1,0 +1,51 @@
+/* ==========================================================================
+   VARIABLES & IDENTITÉ VISUELLE - KIZUNA FEST
+   Palette extraite de l'affiche officielle (ambiance Matsuri lumineuse & festive)
+   ========================================================================== */
+
+:root {
+  /* Palette principale (fidèle à l'affiche) */
+  --color-primary: #e6392e;         /* Rouge vermillon (bloc date / torii / stands) */
+  --color-primary-hover: #c92a20;
+  --color-secondary: #f4b41a;       /* Jaune or (bandeau 01 édition / lanternes) */
+  --color-accent: #2b8ce5;          /* Bleu ciel anime */
+  --color-leaf: #2f6f4e;            /* Vert feuillage (détails subtils) */
+
+  /* Couleurs de fond et surfaces (verre dépoli bleu nuit pour un max de lisibilité) */
+  --color-bg-base: #0c182a;
+  --color-surface: rgba(15, 29, 50, 0.76);
+  --color-surface-solid: #102038;
+  --color-surface-hover: rgba(22, 42, 72, 0.88);
+  --color-border: rgba(255, 255, 255, 0.16);
+
+  /* Textes */
+  --color-text: #f8fbff;
+  --color-text-muted: #c8d6e8;
+  --color-text-dark: #0c182a;
+
+  /* États */
+  --color-whatsapp: #25d366;
+  --color-whatsapp-dark: #128c7e;
+  --color-warning-bg: rgba(244, 180, 26, 0.18);
+  --color-warning-text: #ffd166;
+  --color-success: #2dd4bf;
+  --color-danger: #ff6b6b;
+
+  /* Arrière-plan flouté (ton affiche) */
+  --bg-blur: 12px;
+  --bg-overlay: rgba(10, 22, 40, 0.55); /* Parfait pour une affiche lumineuse */
+
+  /* Typographie */
+  --font-display: 'Space Grotesk', 'Segoe UI', system-ui, sans-serif;
+  --font-body: 'Inter', 'Segoe UI', system-ui, sans-serif;
+
+  /* Espacements, rayons & ombres */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-full: 9999px;
+  --shadow-card: 0 12px 32px rgba(4, 10, 20, 0.42);
+  --shadow-glow: 0 0 24px rgba(230, 57, 46, 0.38);
+  --container-width: 1140px;
+  --transition: all 0.25s ease;
+}
