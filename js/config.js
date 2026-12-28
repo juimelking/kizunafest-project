@@ -33,7 +33,7 @@ window.KIZUNA_CONFIG = {
     },
     {
       label: "Lieu",
-      value: "agora anani(port bouet)",
+      value: "agora anani(port bouet) ainsi le premier evenement otaku de la zone",
       status: "en cours devaluation",
     },
 
@@ -41,6 +41,11 @@ window.KIZUNA_CONFIG = {
       label: "Participation",
       value: "Conditions en cours d'élaboration",
       status: "actuellement indisponible",
+    },
+      {
+      label: "contact",
+      value: "veuillez contacter lorganisateur ourejoindre la coommunauté afin derester informés",
+      status: "assurez vous de remplir lafiche en fin de page",
     },
     
   ],
