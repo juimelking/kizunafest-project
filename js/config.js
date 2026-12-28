@@ -33,24 +33,16 @@ window.KIZUNA_CONFIG = {
     },
     {
       label: "Lieu",
-      value: "Lieu en cours de sélection (agora anani en liste)",
-      status: "actuellement indisponible",
+      value: "agora anani(port bouet)",
+      status: "en cours devaluation",
     },
-    {
-      label: "Horaires",
-      value: "sera communiqué prochainement",
-      status: "actuellement indisponible",
-    },
+
     {
       label: "Participation",
       value: "Conditions en cours d'élaboration",
       status: "actuellement indisponible",
     },
-    {
-      label: "Tarif d'entrée",
-      value: "En cours d'étude selon le sondage",
-      status: "indéterminé",
-    },
+    
   ],
 
   // Activités envisagées (facilement modifiables)
