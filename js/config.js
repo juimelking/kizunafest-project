@@ -29,7 +29,7 @@ window.KIZUNA_CONFIG = {
     {
       label: "Date",
       value: "Mars – Avril 2027",
-      status: "en examination(vos avis pemettront de mieux organiser)",
+      status: "en examination(vos avis pemettront de mieux preparer l'évènement)",
     },
     {
       label: "Lieu",
@@ -43,8 +43,8 @@ window.KIZUNA_CONFIG = {
       status: "actuellement indisponible",
     },
       {
-      label: "contact",
-      value: "veuillez contacter lorganisateur ourejoindre la coommunauté afin derester informés",
+      label: "plusd'infos",
+      value: "veuillez contacter lorganisateur pour rejoindre la coommunauté afin de rester informés",
       status: "assurez vous de remplir lafiche en fin de page",
     },
     
