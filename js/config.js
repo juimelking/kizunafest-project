@@ -43,9 +43,9 @@ window.KIZUNA_CONFIG = {
       status: "actuellement indisponible",
     },
       {
-      label: "plusd'infos",
-      value: "veuillez contacter lorganisateur pour rejoindre la coommunauté afin de rester informés",
-      status: "assurez vous de remplir lafiche en fin de page",
+      label: "plus d'infos",
+      value: "veuillez contacter lorganisateur pour rejoindre la communauté afin de rester informés",
+      status: "assurez vous de remplir la fiche en fin de page",
     },
     
   ],
